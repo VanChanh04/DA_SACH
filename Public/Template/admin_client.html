@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quản lý Người Dùng</title>
+    <link rel="stylesheet" href="../Css/style.css">
+    <link rel="stylesheet" href="../Css/bootstrap.min.css">
+</head>
+<body>
+    <div class="container1">
+        <div class="sidebar">
+            <h2>Admin Dashboard</h2>
+            <ul>
+                <li><a href="#">Tổng quan</a></li>
+                <li><a href="quan-ly-nguoi-dung.html">Quản lý người dùng</a></li>
+                <li><a href="#">Quản lý sản phẩm</a></li>
+                <li><a href="#">Quản lý đơn hàng</a></li>
+                <li><a href="#">Cài đặt</a></li>
+            </ul>
+        </div>
+
+        <div class="main-content">
+            <header>
+                <h1>Quản lý Người Dùng</h1>
+                <div class="dropdown">
+                    <a class="dropdown-toggle d-flex align-items-center" href="#" id="navbarDropdownMenuAvatar" role="button" data-toggle="dropdown" aria-expanded="false">
+                        <img src="../Upload/icon-user.png" class="rounded-circle" height="25" alt="Black and White Portrait of a Man" loading="lazy" />
+                    </a>
+                    <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="navbarDropdownMenuAvatar">
+                        <li><a class="dropdown-item" href="#">Thông tin</a></li>
+                        <li><a class="dropdown-item" href="#">Cài đặt</a></li>
+                        <li><a class="dropdown-item" href="#">Đăng xuất</a></li>
+                    </ul>
+                </div>
+            </header>
+
+            <!-- Bảng quản lý người dùng -->
+            <div class="user-table">
+                <table class="table table-striped">
+                    <thead>
+                        <tr>
+                            <th>#</th>
+                            <th>Tên người dùng</th>
+                            <th>Email</th>
+                            <th>Vai trò</th>
+                            <th>Trạng thái</th>
+                            <th>Thao tác</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>1</td>
+                            <td>Nguyễn Văn A</td>
+                            <td>a.nguyen@example.com</td>
+                            <td>Quản trị viên</td>
+                            <td>Hoạt động</td>
+                            <td>
+                                <button class="btn btn-info btn-sm" data-toggle="modal" data-target="#viewUserModal">Xem chi tiết</button>
+                                <button class="btn btn-warning btn-sm">Sửa</button>
+                                <button class="btn btn-danger btn-sm">Xóa</button>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>2</td>
+                            <td>Trần Thị B</td>
+                            <td>b.tran@example.com</td>
+                            <td>Khách hàng</td>
+                            <td>Hoạt động</td>
+                            <td>
+                                <button class="btn btn-info btn-sm" data-toggle="modal" data-target="#viewUserModal">Xem chi tiết</button>
+                                <button class="btn btn-warning btn-sm">Sửa</button>
+                                <button class="btn btn-danger btn-sm">Xóa</button>
+                            </td>
+                        </tr>
+                        <!-- Các người dùng khác sẽ được thêm vào đây -->
+                    </tbody>
+                </table>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- Modal xem chi tiết người dùng -->
+    <div class="modal fade" id="viewUserModal" tabindex="-1" aria-labelledby="viewUserModalLabel" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="viewUserModalLabel">Chi tiết người dùng</h5>
+                    <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                        <span aria-hidden="true">&times;</span>
+                    </button>
+                </div>
+                <div class="modal-body">
+                    <!-- Nội dung chi tiết người dùng sẽ được hiển thị tại đây -->
+                    <p><strong>Tên người dùng:</strong> Nguyễn Văn A</p>
+                    <p><strong>Email:</strong> a.nguyen@example.com</p>
+                    <p><strong>Vai trò:</strong> Quản trị viên</p>
+                    <p><strong>Trạng thái:</strong> Hoạt động</p>
+                    <p><strong>Ngày đăng ký:</strong> 01/01/2022</p>
+                    <p><strong>Số điện thoại:</strong> 0123456789</p>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-dismiss="modal">Đóng</button>
+                    <button type="button" class="btn btn-primary">Cập nhật người dùng</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="../Js/scripts.js"></script>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

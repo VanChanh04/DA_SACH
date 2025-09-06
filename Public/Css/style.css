@@ -1,0 +1,698 @@
+/* Đảm bảo các biểu tượng hiển thị đúng */
+.fas {
+    font-size: 18px;             /* Điều chỉnh kích thước biểu tượng */
+    color: #333;                 /* Đặt màu sắc cho biểu tượng */
+    transition: color 0.3s;      /* Thêm hiệu ứng chuyển màu khi hover */
+  }
+
+  .fas:hover {
+    color: #007bff;             /* Màu khi hover (chẳng hạn là màu xanh) */
+  }
+  .text-reset {
+    margin-right: 10px;
+  }
+  /* Các item trong navbar */
+  .navbar-nav .nav-link .fas {
+    margin-right: 10px;           /* Tạo khoảng cách giữa icon và text */
+  }
+
+  /* Đảm bảo các biểu tượng trong dropdown có kích thước đồng nhất */
+  .dropdown-menu .fas {
+    font-size: 16px;             /* Đặt kích thước cho biểu tượng trong dropdown */
+    margin-right: 10px;          /* Tạo khoảng cách giữa biểu tượng và text */
+  }
+
+  /* Thu nhỏ navbar, cho chiều rộng là 90% và căn giữa */
+  .navbar {
+    width: 90%;           /* Đặt chiều rộng navbar là 90% */
+    height: 100px;
+    margin: 0 auto;         /* Căn giữa navbar */
+    padding: 5px 20px;      /* Giảm padding của navbar */
+    font-size: 14px;       /* Giảm kích thước font chữ trong navbar */
+    background-color: white; /* Màu nền navbar là màu xanh dương */
+  }
+
+  /* Thu nhỏ các item trong navbar */
+  .navbar-nav .nav-link {
+    padding: 5px 10px;      /* Giảm padding của các item */
+    font-size: 14px;         /* Giảm kích thước font chữ của các item */
+  }
+
+  /* Thu nhỏ dropdown */
+  .dropdown-menu {
+    font-size: 14px;         /* Giảm kích thước font chữ trong dropdown */
+    padding: 5px 10px;       /* Giảm padding của các item trong dropdown */
+  }
+  .navbar-brand {
+    width: 100px;
+    height: 50px;
+  }
+  .navbar-brand img {
+    width: 100%;
+    height: 100%;
+  }
+  /* Thu nhỏ kích thước của avatar */
+  .dropdown-toggle img {
+    height: 30px;            /* Giảm kích thước avatar */
+  }
+
+  /* Thu nhỏ kích thước của biểu tượng hamburger */
+  .navbar-toggler-icon {
+    font-size: 50px;         /* Thu nhỏ biểu tượng toggle (hamburger icon) */
+  }
+  .search-input {
+    width: 0;
+    opacity: 0;
+    transition: width 0.3s ease, opacity 0.3s ease;
+    padding: 5px;
+    border: 1px solid #ccc;
+}
+
+/* Hiển thị ô input khi nhấn vào biểu tượng tìm kiếm */
+.search-input.show {
+    width: 250px;  /* Độ rộng của ô input khi nó xuất hiện */
+    opacity: 1;  /* Đảm bảo ô input hiển thị */
+}
+
+/* Tùy chỉnh cho các icon */
+.navbar .fas {
+    font-size: 20px;
+    cursor: pointer;
+}
+.slider {
+    width: 70%;
+    height: 510px;
+    margin-bottom: 10px;
+}
+.carousel-item img {
+    width: 100%;        /* Đảm bảo hình ảnh chiếm toàn bộ chiều rộng của carousel */
+    height: 500px;      /* Hoặc bất kỳ giá trị chiều cao bạn muốn */
+    object-fit: cover;  /* Đảm bảo hình ảnh không bị méo và phủ đầy container */
+  }
+  .contanier {
+    width: 90%;           /* Đặt chiều rộng navbar là 90% */
+    height: 100px;
+    margin: 0 auto;         /* Căn giữa navbar */
+    padding: 5px 20px;      /* Giảm padding của navbar */
+    font-size: 14px;       /* Giảm kích thước font chữ trong navbar */
+    background-color: white; /* Màu nền navbar là màu xanh dương */
+  }
+  .product-name {
+    white-space: nowrap;  /* Ngăn chặn việc gãy dòng */
+    overflow: hidden;     /* Ẩn nội dung thừa nếu tên sản phẩm quá dài */
+    text-overflow: ellipsis;  /* Thêm dấu ba chấm "..." nếu tên quá dài */
+    
+}
+/* .product-name {
+  white-space: nowrap;      
+  overflow: hidden;         
+  text-overflow: ellipsis;   
+  display: block;            
+  width: 100%;               
+} */
+
+/* Định nghĩa màu vàng cho nút */
+.btn-yellow {
+    background-color: #FFCC00;  /* Màu vàng */
+    color: white;  /* Màu chữ trắng */
+    border: none;  /* Loại bỏ viền mặc định */
+}
+
+.btn-yellow:hover {
+    background-color: #FFB800;  /* Màu vàng đậm hơn khi hover */
+    color: white;  /* Màu chữ vẫn trắng khi hover */
+}
+h2 {
+    text-align: left;
+    margin-left: 15px;  /* Tạo một khoảng cách từ lề trái */
+}
+.product {
+  width: 100%;
+}
+.product-image {
+  width: 100%;          /* Đảm bảo ảnh chiếm hết chiều rộng của container */
+  height: 300px;        /* Đặt chiều cao cố định cho ảnh */
+  object-fit: fill;     /* Kéo dãn ảnh sao cho vừa vặn với vùng chứa */
+  object-position: center;
+}
+.thumbnail {
+    width: 80px;
+    height: 80px;
+    object-fit: cover;
+    cursor: pointer;
+    opacity: 0.6;
+    transition: opacity 0.3s ease;
+}
+.thumbnail:hover, .thumbnail.active {
+    opacity: 1;
+}
+/* Tổng thể */
+.container-fluid {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 10px;  /* Tạo bo tròn góc cho container */
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);  /* Thêm bóng đổ nhẹ cho toàn bộ box */
+}
+
+/* Tiêu đề */
+.bbook-info {
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: #333;
+    margin-bottom: 15px;
+}
+
+/* Định dạng cho các mục thông tin chi tiết */
+.bbook-detail-left-1 ul {
+    list-style: none;
+    padding: 0;
+}
+
+/* Định dạng cho mỗi mục */
+.item-p {
+    font-size: 1rem;
+    margin-bottom: 10px;
+    line-height: 1.5;
+    color: #555;
+}
+
+.item-p strong {
+    color: #000;
+    font-weight: 600;
+}
+
+/* Định dạng cho các liên kết */
+.item-link {
+    color: #007bff;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.item-link:hover {
+    color: #0056b3;
+    text-decoration: underline;
+}
+
+/* Thêm khoảng cách và kiểu cho thẻ span */
+.item-p span {
+    font-style: italic;
+    color: #777;
+}
+.bbook-detail-left {
+    margin-top: 30px;
+}
+
+.b-rate .header p {
+    font-size: 24px;
+    font-weight: bold;
+    color: #333;
+    border-bottom: 2px solid #ddd;
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+}
+
+/* Comment Section */
+.b-rate-1 {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.b-rate-r {
+    margin-bottom: 15px;
+}
+
+.b-rate-r a {
+    font-size: 16px;
+    color: #007bff;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.b-rate-r a:hover {
+    text-decoration: underline;
+}
+
+.comment-disabled {
+    font-size: 14px;
+    color: #999;
+}
+
+.comment-disabled a {
+    color: #007bff;
+}
+
+.b-rate-l ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+
+.b-rate-l ul li {
+    font-size: 16px;
+    color: #666;
+}
+
+/* Rating Form */
+.comment-form {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: space-between;
+}
+
+.comment-from-left {
+    flex: 1;
+    max-width: 60%;
+}
+
+.comment-from-right {
+    flex: 1;
+    max-width: 35%;
+    background-color: #f1f1f1;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.comment-from-right ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+
+.comment-from-right ul li {
+    font-size: 14px;
+    color: #333;
+    margin-bottom: 10px;
+}
+
+.comment-from-right ul li ul {
+    padding-left: 20px;
+}
+
+.comment-from-right strong {
+    font-size: 16px;
+    font-weight: bold;
+}
+
+/* Rating Stars */
+.rating-number {
+    display: flex;
+    gap: 5px;
+    margin-bottom: 20px;
+}
+
+.star-rating {
+    font-size: 20px;
+    color: #ffd700;
+}
+
+.star-rating a {
+    text-decoration: none;
+}
+
+.star-rating a:hover,
+.star-rating-applied a {
+    color: #ffb800;
+}
+
+/* Form Inputs */
+.rating-title input,
+.rating-des textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+.comment-btn input {
+    background-color: #007bff;
+    color: #fff;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s ease;
+}
+
+.comment-btn input:hover {
+    background-color: #0056b3;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .comment-from-left,
+    .comment-from-right {
+        max-width: 100%;
+    }
+
+    .comment-form {
+        flex-direction: column;
+    }
+
+    .comment-from-right {
+        margin-top: 20px;
+    }
+}
+ /* Phần nền của About Us */
+ .about-section {
+    background-color: #f7f7f7;
+    padding: 50px 0;
+  }
+
+  .about-section h2 {
+    font-size: 2.5rem;
+    color: #333;
+    font-weight: 700;
+  }
+
+  .about-section p {
+    font-size: 1.1rem;
+    color: #555;
+    line-height: 1.6;
+  }
+
+  /* Các cột về sứ mệnh và mục tiêu */
+  .about-item {
+    padding: 30px;
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+  }
+
+  .about-item:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2);
+  }
+
+  .about-item h3 {
+    font-size: 1.75rem;
+    color: #007bff;
+    margin-bottom: 15px;
+  }
+
+  .about-item ul {
+    list-style: none;
+    padding-left: 0;
+  }
+
+  .about-item ul li {
+    margin-bottom: 10px;
+    font-size: 1.1rem;
+    color: #333;
+  }
+
+  .about-item ul li::before {
+    content: "✔️";
+    color: #28a745;
+    margin-right: 10px;
+  }
+
+  /* Phần tiêu đề giá trị cốt lõi */
+  .core-values h3 {
+    font-size: 2rem;
+    text-align: center;
+    color: #333;
+    margin-bottom: 30px;
+  }
+
+  .core-values .col-md-4 {
+    margin-bottom: 30px;
+  }
+
+  .core-values .col-md-4 h5 {
+    font-size: 1.5rem;
+    color: #007bff;
+    font-weight: 600;
+  }
+
+  .core-values .col-md-4 p {
+    font-size: 1.1rem;
+    color: #555;
+  }
+  .contact-section {
+    padding: 50px 0;
+    background-color: #f8f9fa;
+  }
+
+  .contact-header {
+    font-size: 2.5rem;
+    color: #333;
+    text-align: center;
+    margin-bottom: 30px;
+  }
+
+  .contact-info h3 {
+    color: #007bff;
+    margin-bottom: 20px;
+  }
+
+  .contact-info p {
+    font-size: 1.1rem;
+    color: #555;
+  }
+
+  .form-section {
+    background-color: #fff;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  }
+
+  .form-section label {
+    font-weight: 600;
+    color: #333;
+  }
+
+  .form-section input,
+  .form-section textarea {
+    border-radius: 8px;
+    border: 1px solid #ddd;
+    padding: 12px;
+    margin-bottom: 20px;
+    width: 100%;
+  }
+
+  .form-section button {
+    background-color: #007bff;
+    color: #fff;
+    padding: 12px 30px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 1.1rem;
+  }
+
+  .form-section button:hover {
+    background-color: #0056b3;
+  }
+
+  .map-container {
+    margin-top: 40px;
+    position: relative;
+    height: 400px;
+  }
+
+  iframe {
+    width: 100%;
+    height: 100%;
+    border: none;
+    border-radius: 8px;
+  }
+  @media (min-width: 1025px) {
+    .h-custom {
+    height: 100vh !important;
+    }
+    }
+    
+    .card-registration .select-input.form-control[readonly]:not([disabled]) {
+    font-size: 1rem;
+    line-height: 2.15;
+    padding-left: .75em;
+    padding-right: .75em;
+    }
+    
+    .card-registration .select-arrow {
+    top: 13px;
+    }
+/* Ẩn nút tăng/giảm trong trình duyệt Chrome, Safari */
+input[type="number"]::-webkit-outer-spin-button,
+input[type="number"]::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+.gradient-custom-2 {
+  /* fallback for old browsers */
+  background: #fccb90;
+  
+  /* Chrome 10-25, Safari 5.1-6 */
+  background: -webkit-linear-gradient(to right, #ee7724, #d8363a, #dd3675, #b44593);
+  
+  /* W3C, IE 10+/ Edge, Firefox 16+, Chrome 26+, Opera 12+, Safari 7+ */
+  background: linear-gradient(to right, #ee7724, #d8363a, #dd3675, #b44593);
+  }
+  
+  @media (min-width: 768px) {
+  .gradient-form {
+  height: 100vh !important;
+  }
+  }
+  @media (min-width: 769px) {
+  .gradient-custom-2 {
+  border-top-right-radius: .3rem;
+  border-bottom-right-radius: .3rem;
+  }
+  }
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+
+.container1 {
+    display: flex;
+    width: 100%;
+}
+
+.sidebar {
+    background-color: #2c3e50;
+    color: #ecf0f1;
+    padding: 20px;
+    width: 250px;
+    height: 100vh;
+}
+
+.sidebar h2 {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.sidebar ul {
+    list-style-type: none;
+}
+
+.sidebar ul li {
+    margin: 20px 0;
+}
+
+.sidebar ul li a {
+    color: #ecf0f1;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+.sidebar ul li a:hover {
+    text-decoration: underline;
+}
+
+.main-content {
+    flex-grow: 1;
+    padding: 20px;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+header h1 {
+    font-size: 24px;
+}
+
+.user-info {
+    font-size: 16px;
+}
+
+.logout-btn {
+    padding: 5px 10px;
+    background-color: #e74c3c;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+.logout-btn:hover {
+    background-color: #c0392b;
+}
+
+.cards {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+.card-1 {
+    background-color: white;
+    padding: 20px;
+    width: 30%;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+.card h3 {
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.card p {
+    font-size: 24px;
+    color: #2c3e50;
+}
+
+.charts {
+    margin-top: 20px;
+}
+
+.chart {
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+.chart {
+  background-color: white;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  margin-top: 20px;
+  height: 700px; /* Giảm chiều cao của chart */
+}
+
+canvas {
+  width: 50% !important; /* Đặt chiều rộng là 50% */
+  height: 50% !important; /* Đặt chiều cao là 50% */
+  max-width: 300px; /* Giới hạn kích thước tối đa */
+  max-height: 300px; /* Giới hạn chiều cao tối đa */
+  margin: 0 auto; /* Căn giữa biểu đồ */
+}
+.modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.close {
+  position: absolute;
+  border: none;
+  background: white;
+  right: 15px;  /* Căn vào phía bên phải */
+}
+.disabled-link {
+  pointer-events: none; /* Vô hiệu hóa sự kiện chuột */
+  opacity: 0.5; /* Làm mờ liên kết */
+  cursor: not-allowed; /* Hiển thị con trỏ chuột không hợp lệ */
+}
+
+
+

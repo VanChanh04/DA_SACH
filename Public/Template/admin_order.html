@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quản lý Đơn Hàng</title>
+    <link rel="stylesheet" href="../Css/style.css">
+    <link rel="stylesheet" href="../Css/bootstrap.min.css">
+</head>
+<body>
+    <div class="container1">
+        <div class="sidebar">
+            <h2>Admin Dashboard</h2>
+            <ul>
+                <li><a href="#">Tổng quan</a></li>
+                <li><a href="#">Quản lý người dùng</a></li>
+                <li><a href="#">Quản lý sản phẩm</a></li>
+                <li><a href="quan-ly-don-hang.html">Quản lý đơn hàng</a></li>
+                <li><a href="#">Cài đặt</a></li>
+            </ul>
+        </div>
+
+        <div class="main-content">
+            <header>
+                <h1>Quản lý Đơn Hàng</h1>
+                <div class="dropdown">
+                    <a class="dropdown-toggle d-flex align-items-center" href="#" id="navbarDropdownMenuAvatar" role="button" data-toggle="dropdown" aria-expanded="false">
+                        <img src="../Upload/icon-user.png" class="rounded-circle" height="25" alt="Black and White Portrait of a Man" loading="lazy" />
+                    </a>
+                    <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="navbarDropdownMenuAvatar">
+                        <li><a class="dropdown-item" href="#">Thông tin</a></li>
+                        <li><a class="dropdown-item" href="#">Cài đặt</a></li>
+                        <li><a class="dropdown-item" href="#">Đăng xuất</a></li>
+                    </ul>
+                </div>
+            </header>
+
+            <!-- Bảng quản lý đơn hàng -->
+            <div class="order-table">
+                <table class="table table-striped">
+                    <thead>
+                        <tr>
+                            <th>#</th>
+                            <th>Mã đơn hàng</th>
+                            <th>Tên khách hàng</th>
+                            <th>Trạng thái</th>
+                            <th>Thao tác</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>1</td>
+                            <td>DH001</td>
+                            <td>Nguyễn Văn A</td>
+                            <td>Đang xử lý</td>
+                            <td>
+                                <button class="btn btn-info btn-sm" data-toggle="modal" data-target="#viewOrderModal">Xem chi tiết</button>
+                                <button class="btn btn-success btn-sm">Cập nhật trạng thái</button>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>2</td>
+                            <td>DH002</td>
+                            <td>Trần Thị B</td>
+                            <td>Đã giao</td>
+                            <td>
+                                <button class="btn btn-info btn-sm" data-toggle="modal" data-target="#viewOrderModal">Xem chi tiết</button>
+                                <button class="btn btn-success btn-sm">Cập nhật trạng thái</button>
+                            </td>
+                        </tr>
+                        <!-- Các đơn hàng khác sẽ được thêm vào đây -->
+                    </tbody>
+                </table>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- Modal xem chi tiết đơn hàng -->
+    <div class="modal fade" id="viewOrderModal" tabindex="-1" aria-labelledby="viewOrderModalLabel" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="viewOrderModalLabel">Chi tiết đơn hàng</h5>
+                    <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                        <span aria-hidden="true">&times;</span>
+                    </button>
+                </div>
+                <div class="modal-body">
+                    <!-- Nội dung chi tiết đơn hàng sẽ được hiển thị tại đây -->
+                    <p><strong>Mã đơn hàng:</strong> DH001</p>
+                    <p><strong>Tên khách hàng:</strong> Nguyễn Văn A</p>
+                    <p><strong>Địa chỉ giao hàng:</strong> 123 Đường ABC, Hà Nội</p>
+                    <p><strong>Sản phẩm:</strong> Sản phẩm A, Sản phẩm B</p>
+                    <p><strong>Tổng tiền:</strong> 850,000 VND</p>
+                    <p><strong>Trạng thái:</strong> Đang xử lý</p>
+                    <p><strong>Ngày đặt:</strong> 22/02/2025</p>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-dismiss="modal">Đóng</button>
+                    <button type="button" class="btn btn-primary">Cập nhật trạng thái</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="../Js/scripts.js"></script>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
